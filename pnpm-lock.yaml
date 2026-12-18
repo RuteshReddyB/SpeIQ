@@ -161,32 +161,32 @@ packages:
     engines: {node: '>= 16'}
 
   '@appsmithorg/kite-analytics@1.4.0':
-    resolution: {integrity: sha512-mc4RaSELVCZB12cPV++TC1XhKALk9z2skS7W3jU8pQqYo32zo6F3uemcpgHEO8WTNENMcksszfO9mNIdK7fr5g==, tarball: download/@appsmithorg/kite-analytics/1.4.0/8940fbdbdadb7f6cb53c4a6b21ecf3b7a87b0908}
+    resolution: {integrity: sha512-mc4RaSELVCZB12cPV++TC1XhKALk9z2skS7W3jU8pQqYo32zo6F3uemcpgHEO8WTNENMcksszfO9mNIdK7fr5g==, tarball: https://npm.pkg.github.com/download/@appsmithorg/kite-analytics/1.4.0/8940fbdbdadb7f6cb53c4a6b21ecf3b7a87b0908}
 
   '@appsmithorg/kite-ui@0.6.0':
-    resolution: {integrity: sha512-a0dqvC1OeAVB1uk8PsOEl8Sf3W+LdOzP+vFDT1hdPDgNpAo4egSaXHtCqwzoDOUKV7o4FNm63Ed/wgDu2QV4EQ==, tarball: download/@appsmithorg/kite-ui/0.6.0/8238ae8bb07a9962b3cd9829c1167ea81737adf1}
+    resolution: {integrity: sha512-a0dqvC1OeAVB1uk8PsOEl8Sf3W+LdOzP+vFDT1hdPDgNpAo4egSaXHtCqwzoDOUKV7o4FNm63Ed/wgDu2QV4EQ==, tarball: https://npm.pkg.github.com/download/@appsmithorg/kite-ui/0.6.0/8238ae8bb07a9962b3cd9829c1167ea81737adf1}
     peerDependencies:
       ai: ^5.0.0
       react: ^19.1.0
       react-dom: ^19.1.0
 
   '@appsmithorg/template-backend@1.5.0':
-    resolution: {integrity: sha512-Rwm3ke86oqIXc/2UHanaXMnoy7TdkjmRmlDeGrjT+vn9W1uz4ggI3CEq/2QvUOj4svHM9JqoZpI2KuZnanRDkw==, tarball: download/@appsmithorg/template-backend/1.5.0/058fc8defb07fd8fb6ff361b5ad376222b892959}
+    resolution: {integrity: sha512-Rwm3ke86oqIXc/2UHanaXMnoy7TdkjmRmlDeGrjT+vn9W1uz4ggI3CEq/2QvUOj4svHM9JqoZpI2KuZnanRDkw==, tarball: https://npm.pkg.github.com/download/@appsmithorg/template-backend/1.5.0/058fc8defb07fd8fb6ff361b5ad376222b892959}
     peerDependencies:
       fastify: 5.12.6
       next: '>=15'
 
   '@appsmithorg/template-frontend@1.4.3':
-    resolution: {integrity: sha512-BMnaZQByjkeGk2P2zPRcWLNnSANH6XvUwYbW9DQVFevOLz2ltnLfiXUvM7srFqSSlVBz6Rt376stlkxD0QAimg==, tarball: download/@appsmithorg/template-frontend/1.4.3/f370ee783f2a317419d8253c00e14249bdf6821d}
+    resolution: {integrity: sha512-BMnaZQByjkeGk2P2zPRcWLNnSANH6XvUwYbW9DQVFevOLz2ltnLfiXUvM7srFqSSlVBz6Rt376stlkxD0QAimg==, tarball: https://npm.pkg.github.com/download/@appsmithorg/template-frontend/1.4.3/f370ee783f2a317419d8253c00e14249bdf6821d}
     hasBin: true
     peerDependencies:
       react: ^19.1.0
 
   '@appsmithorg/template-shared@1.1.0':
-    resolution: {integrity: sha512-D3R9TJeXgMnnk9d3iCe6QIySqwMZx/o0ba+eKjOjYidw+NeRrqgWaYiI/P0yydzI895H1tV6Lq0hAA6WFKxFCQ==, tarball: download/@appsmithorg/template-shared/1.1.0/a469f64ebface0dfc055e09f9167da4ca8d9b9ee}
+    resolution: {integrity: sha512-D3R9TJeXgMnnk9d3iCe6QIySqwMZx/o0ba+eKjOjYidw+NeRrqgWaYiI/P0yydzI895H1tV6Lq0hAA6WFKxFCQ==, tarball: https://npm.pkg.github.com/download/@appsmithorg/template-shared/1.1.0/a469f64ebface0dfc055e09f9167da4ca8d9b9ee}
 
   '@appsmithorg/template-shared@1.2.0':
-    resolution: {integrity: sha512-6kOQ+DrRlnIz19yc5GjdIyLFqLcsP5NGfMh4pv0gvuyVKtI6d5lPYagA76PN53QUp6udHAPW54UkQcJmObtinQ==, tarball: download/@appsmithorg/template-shared/1.2.0/d4048bb411d0836de829ed8059545abef5e3c55b}
+    resolution: {integrity: sha512-6kOQ+DrRlnIz19yc5GjdIyLFqLcsP5NGfMh4pv0gvuyVKtI6d5lPYagA76PN53QUp6udHAPW54UkQcJmObtinQ==, tarball: https://npm.pkg.github.com/download/@appsmithorg/template-shared/1.2.0/d4048bb411d0836de829ed8059545abef5e3c55b}
 
   '@aws-crypto/crc32@5.2.0':
     resolution: {integrity: sha512-nLbCWqQNgUiwwtFsen1AdzAtvuLRsQS8rYgMuxCrdKf9kOssamGLuPwyTY9wyYblNr9+1XM8v6zoDTPPSIeANg==}
