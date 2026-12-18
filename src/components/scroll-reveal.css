@@ -1,0 +1,37 @@
+/* Hero rise — pairs with scroll-reveal.tsx and the `.reveal` rules in
+ * globals.css. The first `data-hero` element among its siblings (the
+ * template's Hero sets it) and the `reveal` elements inside it rise from the
+ * first painted frame instead of waiting for the observer, so the hero text
+ * counts as the page's largest paint; Chrome skips text at opacity 0, so the
+ * rise starts at 0.1. The transition repeats the `.reveal` one in globals.css.
+ * Once the observer adds `is-revealed`, the `.reveal` rules hold the element,
+ * so showing it again (a drawer, a breakpoint) does not replay the rise.
+ * The guard stands in for @starting-style support: Chrome 117 and Firefox 129
+ * shipped transition-behavior with it, and Safari 17.5 shipped it with
+ * text-wrap: balance. Browsers that fail the guard keep the observer reveal. */
+@supports (transition-behavior: allow-discrete) and (text-wrap: balance) {
+  html.js [data-hero]:not([data-hero] ~ [data-hero]) {
+    &.reveal:not(.is-revealed),
+    & .reveal:not(.is-revealed) {
+      opacity: 1;
+      transform: none;
+      @media (prefers-reduced-motion: no-preference) {
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      @starting-style {
+        opacity: 0.1;
+        transform: translateY(16px);
+      }
+    }
+    /* A reveal inside a rising reveal rides its parent's rise. */
+    &.reveal .reveal:not(.is-revealed),
+    & .reveal .reveal:not(.is-revealed) {
+      @starting-style {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  }
+}

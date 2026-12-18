@@ -1,0 +1,2 @@
+source,destination,statusCode,caseSensitive,preserveQueryParams
+/dashboard/trending,/dashboard/feed,301,false,true

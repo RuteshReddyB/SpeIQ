@@ -1,0 +1,87 @@
+/* Admin chrome overrides for the embedded Content tab.
+ *
+ * The admin Nav is hidden (admin.components.Nav -> HiddenNav, which renders
+ * null). Payload's admin shell is a two-column grid — `nav | content` — and it
+ * relies on the nav being the FIRST grid child so the content `__wrap` lands in
+ * the second column. With HiddenNav rendering null there is no nav element, so
+ * the lone `__wrap` auto-places into column ONE (the nav column) and collapses
+ * to the nav width — or to 0 once that column is zeroed. (This is why tuning the
+ * content column had no effect: the content was never in it.)
+ *
+ * Fix: with the nav gone the shell has a single child, so force a single
+ * full-width column. The content wrap then fills the admin regardless of which
+ * track Payload's own rules would otherwise define. `!important` because
+ * Payload's @payloadcms/ui CSS is bundled after this file and sets the
+ * `.template-default` grid in several nav states.
+ *
+ * Loaded as a side-effect import from HiddenNav.tsx (always mounted in the admin
+ * layout), so no extra importMap entry or config wiring is required. */
+.template-default {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+/* The nav toggler (the chevron/hamburger button top-left) only opens/closes the
+ * nav we've hidden, so it's dead chrome. Payload reserves a fixed gutter-width
+ * column for it on the left of the content; hiding the wrapper removes both the
+ * button and that reserved column so the content starts flush-left. */
+.template-default__nav-toggler-wrapper {
+  display: none !important;
+}
+
+/* Next's dev-tools badge (the red "N Issues" pill). The sandbox preview runs
+ * `next dev`, and Next still renders the badge whenever errors exist even with
+ * `devIndicators: false`. The site hides it in `src/app/globals.css`, but the
+ * `(payload)` layout never loads that file, so the pill sat in the editor's
+ * chrome. This also hides Next's dev error overlay inside the admin; editors
+ * aren't the audience for either. */
+nextjs-portal {
+  display: none !important;
+}
+
+/* The AI tab (IdeaPanel, marked `data-kite-page-wizard`) owns the create
+ * screen while it is shown: the form fields around it and the Save control are
+ * hidden, not unmounted, so switching to the Manual tab drops the marker and
+ * the form comes back as it was. */
+.render-fields:has(> [data-kite-page-wizard='active'])
+  > :not([data-kite-page-wizard]) {
+  display: none !important;
+}
+
+/* The "Creating new Page" strip and its Save control go: the AI tab has its
+ * own button. The strip's height goes to zero with it, so the panel's sticky
+ * preview, which sits below that strip, moves up to the top. */
+.collection-edit:has([data-kite-page-wizard='active']) {
+  --doc-controls-height: 0px;
+}
+.collection-edit:has([data-kite-page-wizard='active']) .doc-controls {
+  display: none !important;
+}
+
+/* The page's Parent picker is Payload's own select, sitting in one row with
+ * the design system's Title and Slug inputs. Match their label and box so
+ * the three line up, and keep its placeholder and arrow on one line however
+ * narrow the column gets — react-select otherwise wraps the arrow below. */
+#field-parent .field-label {
+  margin-bottom: 12px !important;
+  padding: 0 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 19px !important;
+  color: var(--color-fg-normal) !important;
+}
+#field-parent .rs__control {
+  flex-wrap: nowrap !important;
+  min-height: 36px !important;
+  height: 36px !important;
+  box-shadow: none !important;
+}
+#field-parent .rs__value-container {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+#field-parent .rs__placeholder,
+#field-parent .rs__single-value {
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+}

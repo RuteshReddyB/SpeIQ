@@ -1,0 +1,222 @@
+{
+  "schema_version": "2.3",
+  "primary_conversion": "contact",
+  "primary_conversion_event": "contact_completed",
+  "primary_conversion_medium": "form",
+  "events": [
+    "contact_email_clicked",
+    "contact_phone_clicked",
+    "get_started_clicked",
+    "feed_step_clicked",
+    "feed_opened",
+    "plan_dialog_opened",
+    "form_submitted",
+    "post_planned",
+    "content_expanded",
+    "feed_retried",
+    "hero_secondary_clicked",
+    "support_email_clicked",
+    "contact_completed",
+    "nav_clicked",
+    "footer_email_clicked",
+    "footer_phone_clicked"
+  ],
+  "media_event_names": [],
+  "has_item_stamp": false,
+  "has_unnamed_media_stamp": false,
+  "has_hooked_conversion_form": true,
+  "pages": [],
+  "shared": [
+    {
+      "cta_id": "contact-email",
+      "kind": "cta",
+      "event": "contact_email_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "contact-phone",
+      "kind": "cta",
+      "event": "contact_phone_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary"
+    },
+    {
+      "cta_id": "cta-block",
+      "kind": "cta",
+      "event": "get_started_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "dash-step-feed",
+      "kind": "cta",
+      "event": "feed_step_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary"
+    },
+    {
+      "cta_id": "dash-open-feed",
+      "kind": "cta",
+      "event": "feed_opened",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary",
+      "href": "/dashboard/feed"
+    },
+    {
+      "cta_id": "dash-plan-post",
+      "kind": "cta",
+      "event": "plan_dialog_opened",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "plan_post",
+      "kind": "form",
+      "event": "form_submitted",
+      "is_conversion": false,
+      "surface_id": null
+    },
+    {
+      "cta_id": "dash-add-plan",
+      "kind": "cta",
+      "event": "post_planned",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "faq-question",
+      "kind": "expand",
+      "event": "content_expanded",
+      "is_conversion": false,
+      "surface_id": null
+    },
+    {
+      "cta_id": "feed-retry",
+      "kind": "cta",
+      "event": "feed_retried",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "hero-primary",
+      "kind": "cta",
+      "event": "get_started_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "hero-secondary",
+      "kind": "cta",
+      "event": "hero_secondary_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary"
+    },
+    {
+      "cta_id": "home-hero-primary",
+      "kind": "cta",
+      "event": "get_started_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary"
+    },
+    {
+      "cta_id": "support-email",
+      "kind": "cta",
+      "event": "support_email_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary"
+    },
+    {
+      "cta_id": "support",
+      "kind": "form",
+      "event": "contact_completed",
+      "is_conversion": true,
+      "surface_id": null,
+      "goal_type": "contact",
+      "conversion_medium": "form"
+    },
+    {
+      "cta_id": "footer-link",
+      "kind": "nav",
+      "event": "nav_clicked",
+      "is_conversion": false,
+      "surface_id": null
+    },
+    {
+      "cta_id": "footer-email",
+      "kind": "cta",
+      "event": "footer_email_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary"
+    },
+    {
+      "cta_id": "footer-phone",
+      "kind": "cta",
+      "event": "footer_phone_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "secondary"
+    },
+    {
+      "cta_id": "social-link",
+      "kind": "nav",
+      "event": "nav_clicked",
+      "is_conversion": false,
+      "surface_id": null
+    },
+    {
+      "cta_id": "home",
+      "kind": "nav",
+      "event": "nav_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "href": "/"
+    },
+    {
+      "cta_id": "header-link",
+      "kind": "nav",
+      "event": "nav_clicked",
+      "is_conversion": false,
+      "surface_id": null
+    },
+    {
+      "cta_id": "header-get-started",
+      "kind": "cta",
+      "event": "get_started_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "role": "primary",
+      "href": "/dashboard"
+    },
+    {
+      "cta_id": "dashboard-home",
+      "kind": "nav",
+      "event": "nav_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "href": "/dashboard"
+    },
+    {
+      "cta_id": "home-site",
+      "kind": "nav",
+      "event": "nav_clicked",
+      "is_conversion": false,
+      "surface_id": null,
+      "href": "/"
+    }
+  ],
+  "shared_surfaces": []
+}

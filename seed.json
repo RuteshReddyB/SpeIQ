@@ -1,0 +1,516 @@
+{
+  "siteSettings": {
+    "brandName": "SpeIQ",
+    "logoUrl": "https://static.kite.ai/image/upload/v1797585616/app/8bcb7071-114f-4b85-ad06-5c2681099214/speiqlogo-light-dzqj00tn-55d3aef72798.png",
+    "colors": {
+      "primary": "#0a0a0a",
+      "accent": "#2a2b2f"
+    },
+    "fonts": {
+      "heading": "Inter Tight",
+      "body": "Inter Tight"
+    },
+    "navItems": [
+      {
+        "label": "Features",
+        "href": "/features"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Support",
+        "href": "/support"
+      },
+      {
+        "label": "Dashboard",
+        "href": "/dashboard"
+      }
+    ],
+    "footer": {
+      "tagline": "Every voice gains intelligence to communicate with clarity, context and confidence.",
+      "copyright": "\u00a9 SpeIQ. Developed by AIResearxhLabs, fiscally sponsored by BSRS Digital Solutions.",
+      "links": [
+        {
+          "label": "Features",
+          "href": "/features"
+        },
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Support",
+          "href": "/support"
+        },
+        {
+          "label": "Dashboard",
+          "href": "/dashboard"
+        }
+      ]
+    },
+    "socialLinks": [],
+    "contact": {
+      "email": "info@bsrsdigital.in",
+      "address": "Bangalore, Karnataka, India"
+    },
+    "businessType": "",
+    "defaultSeo": {
+      "title": "SpeIQ: Manage social media across all platforms",
+      "description": "SpeIQ is a social media management app to create, schedule and publish to LinkedIn, Facebook, Instagram and X with AI-powered assistance. Get started free."
+    }
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "seo": {
+        "title": "SpeIQ: Manage social media across all platforms",
+        "description": "SpeIQ is a social media management app to create, schedule and publish to LinkedIn, Facebook, Instagram and X with AI-powered assistance. Get started free."
+      },
+      "layout": [
+        {
+          "blockType": "homeHero",
+          "heading": "Manage social media across all platforms from one app.",
+          "subheading": "Create, schedule and publish to LinkedIn, Facebook, Instagram and X with AI-powered assistance.",
+          "ctaLabel": "Get Started for Free",
+          "ctaHref": "/dashboard",
+          "platforms": [
+            {
+              "name": "LinkedIn"
+            },
+            {
+              "name": "Facebook"
+            },
+            {
+              "name": "Instagram"
+            },
+            {
+              "name": "X (Twitter)"
+            }
+          ]
+        },
+        {
+          "blockType": "toolsBento",
+          "heading": "Everything you need, nothing you don't",
+          "subheading": "Purpose-built tools to help you create better content, reach wider audiences, and grow your brand.",
+          "tools": [
+            {
+              "title": "AI-Powered Composer",
+              "description": "Draft, refine, and optimize your posts with built-in AI assistance for maximum impact.",
+              "visual": "composer"
+            },
+            {
+              "title": "Smart Scheduling",
+              "description": "Schedule posts across platforms with an interactive calendar and intelligent auto-posting.",
+              "visual": "schedule"
+            },
+            {
+              "title": "Analytics Dashboard",
+              "description": "Track engagement, reach, and audience growth with actionable real-time insights.",
+              "visual": "analytics"
+            },
+            {
+              "title": "Multi-Platform Posting",
+              "description": "Publish to LinkedIn, Facebook, Instagram, and X simultaneously from a single composer.",
+              "visual": "platforms"
+            },
+            {
+              "title": "Personalised Feed",
+              "description": "See posts from business and organisation accounts using SpeIQ, in the order SpeIQ recommends for you.",
+              "visual": "feed"
+            },
+            {
+              "title": "Real-Time Notifications",
+              "description": "Get instant alerts on post performance, engagement milestones, and publishing status.",
+              "visual": "notifications"
+            }
+          ]
+        },
+        {
+          "blockType": "workflowScroll",
+          "heading": "From first draft to final numbers",
+          "steps": [
+            {
+              "label": "Compose",
+              "title": "AI-Powered Composer",
+              "text": "Draft, refine, and optimize your posts with built-in AI assistance for maximum impact.",
+              "visual": "compose"
+            },
+            {
+              "label": "Schedule",
+              "title": "Smart Scheduling",
+              "text": "Schedule posts across platforms with an interactive calendar and intelligent auto-posting.",
+              "visual": "schedule"
+            },
+            {
+              "label": "Publish",
+              "title": "Multi-Platform Posting",
+              "text": "Publish to LinkedIn, Facebook, Instagram, and X simultaneously from a single composer.",
+              "visual": "publish"
+            },
+            {
+              "label": "Track",
+              "title": "Analytics Dashboard",
+              "text": "Track engagement, reach, and audience growth with actionable real-time insights.",
+              "visual": "track"
+            }
+          ]
+        },
+        {
+          "blockType": "platformsBand",
+          "heading": "Publish everywhere at once",
+          "body": "Connect your accounts and manage your entire social presence from a single dashboard.",
+          "platforms": [
+            {
+              "name": "LinkedIn"
+            },
+            {
+              "name": "Facebook"
+            },
+            {
+              "name": "Instagram"
+            },
+            {
+              "name": "X (Twitter)"
+            }
+          ],
+          "stats": [
+            {
+              "value": "4",
+              "label": "platforms: LinkedIn, Facebook, Instagram and X"
+            },
+            {
+              "value": "6",
+              "label": "tools to create, schedule, publish and track"
+            }
+          ],
+          "storeLabels": [
+            {
+              "label": "Download on the App Store"
+            },
+            {
+              "label": "Get it on Google Play"
+            }
+          ]
+        },
+        {
+          "blockType": "cta",
+          "heading": "Ready to level up your social strategy?",
+          "body": "Join creators and businesses who manage their social presence smarter with SpeIQ.",
+          "ctaLabel": "Get Started for Free",
+          "ctaHref": "/dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "features",
+      "title": "Features",
+      "seo": {
+        "title": "Features | SpeIQ",
+        "description": "Six tools for creating, scheduling and publishing: an AI composer, smart scheduling, analytics, multi-platform posting, a personalised feed and notifications."
+      },
+      "layout": [
+        {
+          "blockType": "hero",
+          "heading": "Six tools for creating, scheduling and publishing.",
+          "subheading": "Everything you need, nothing you don't. Purpose-built tools to help you create better content, reach wider audiences, and grow your brand.",
+          "primaryCtaLabel": "Get Started",
+          "primaryCtaHref": "/dashboard",
+          "secondaryCtaLabel": "Download on the App Store"
+        },
+        {
+          "blockType": "toolsBento",
+          "heading": "Everything you need, nothing you don't",
+          "subheading": "Purpose-built tools to help you create better content, reach wider audiences, and grow your brand.",
+          "tools": [
+            {
+              "title": "AI-Powered Composer",
+              "description": "Draft, refine, and optimize your posts with built-in AI assistance for maximum impact.",
+              "visual": "composer"
+            },
+            {
+              "title": "Smart Scheduling",
+              "description": "Schedule posts across platforms with an interactive calendar and intelligent auto-posting.",
+              "visual": "schedule"
+            },
+            {
+              "title": "Analytics Dashboard",
+              "description": "Track engagement, reach, and audience growth with actionable real-time insights.",
+              "visual": "analytics"
+            },
+            {
+              "title": "Multi-Platform Posting",
+              "description": "Publish to LinkedIn, Facebook, Instagram, and X simultaneously from a single composer.",
+              "visual": "platforms"
+            },
+            {
+              "title": "Personalised Feed",
+              "description": "See posts from business and organisation accounts using SpeIQ, in the order SpeIQ recommends for you.",
+              "visual": "feed"
+            },
+            {
+              "title": "Real-Time Notifications",
+              "description": "Get instant alerts on post performance, engagement milestones, and publishing status.",
+              "visual": "notifications"
+            }
+          ]
+        },
+        {
+          "blockType": "featureGrid",
+          "heading": "Good to know",
+          "features": [
+            {
+              "title": "Analytics sync",
+              "description": "Analytics for social media posts typically sync every 4\u20136 hours. Depending on platform API limits, especially LinkedIn and X, real-time engagement data may show a slight delay."
+            },
+            {
+              "title": "AI usage limits",
+              "description": "AI usage limits reset on the 1st of every month at midnight UTC. SpeIQ has Basic and Pro plans, and Pro raises the monthly AI query allowance."
+            },
+            {
+              "title": "Publishing connections",
+              "description": "Publishing needs your account connected on the dashboard. If a connection stops working, reconnect it to refresh the token."
+            }
+          ]
+        },
+        {
+          "blockType": "cta",
+          "heading": "Ready to level up your social strategy?",
+          "body": "Join creators and businesses who manage their social presence smarter with SpeIQ.",
+          "ctaLabel": "Get Started for Free",
+          "ctaHref": "/dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "seo": {
+        "title": "About SpeIQ",
+        "description": "SpeIQ is developed by AIResearxhLabs, a community initiative fiscally sponsored by BSRS Digital Solutions, based in Bangalore, Karnataka, India."
+      },
+      "layout": [
+        {
+          "blockType": "hero",
+          "heading": "Every voice gains intelligence to communicate with clarity, context and confidence.",
+          "subheading": "SpeIQ is a social media management platform developed by AIResearxhLabs, a community initiative fiscally sponsored by BSRS Digital Solutions.",
+          "primaryCtaLabel": "Get Started",
+          "primaryCtaHref": "/dashboard"
+        },
+        {
+          "blockType": "statementReveal",
+          "kicker": "About SpeIQ",
+          "statement": "Create, refine, schedule and publish with AI-powered context, sentiment, and policy-aware review."
+        },
+        {
+          "blockType": "featureGrid",
+          "heading": "About SpeIQ",
+          "features": [
+            {
+              "title": "Developed by",
+              "description": "AIResearxhLabs, a community initiative."
+            },
+            {
+              "title": "Fiscal sponsor",
+              "description": "BSRS Digital Solutions."
+            },
+            {
+              "title": "Based in",
+              "description": "Bangalore, Karnataka, India."
+            },
+            {
+              "title": "Available on",
+              "description": "Web, iOS (App Store) and Android (Google Play)."
+            },
+            {
+              "title": "Data deletion",
+              "description": "Connected-account tokens are managed on the server side. You can delete your account and data yourself from Settings, or request deletion by email."
+            }
+          ]
+        },
+        {
+          "blockType": "cta",
+          "heading": "Ready to level up your social strategy?",
+          "body": "Join creators and businesses who manage their social presence smarter with SpeIQ.",
+          "ctaLabel": "Get Started for Free",
+          "ctaHref": "/dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "support",
+      "title": "Support",
+      "seo": {
+        "title": "Support & Help Center | SpeIQ",
+        "description": "Find answers about publishing, AI limits, analytics and billing, or send the SpeIQ team a message. Email info@bsrsdigital.in."
+      },
+      "layout": [
+        {
+          "blockType": "hero",
+          "heading": "Support & Help Center",
+          "subheading": "How can we help you? Find answers to common questions or reach out to our team directly."
+        },
+        {
+          "blockType": "supportForm",
+          "heading": "Contact the team",
+          "intro": "Tell us what you need help with.",
+          "email": "info@bsrsdigital.in",
+          "address": "Bangalore, Karnataka, India",
+          "responseTime": "We typically respond within 24-48 hours.",
+          "submitTicketLabel": "Submit ticket",
+          "sendMessageLabel": "Send a message"
+        },
+        {
+          "blockType": "faq",
+          "heading": "Common questions",
+          "items": [
+            {
+              "question": "My scheduled posts failed to publish. What went wrong?",
+              "answer": "Usually, this happens if your social media account's OAuth token has expired or been revoked. Go to the Dashboard, locate the platform card, disconnect the affected account, and reconnect it to refresh the token. Also, ensure your posts comply with the platform's specific media and text guidelines."
+            },
+            {
+              "question": "I've hit my AI drafting limit. When does it reset?",
+              "answer": "AI usage limits reset on the 1st of every month at midnight UTC. If you are on the Basic plan, consider upgrading to Pro to increase your monthly AI query allowance."
+            },
+            {
+              "question": "Why was my account temporarily restricted?",
+              "answer": "Accounts may be temporarily restricted if our system detects spam-like posting behavior or repeated violations of social media platform API rate limits. Please contact support via the form on this page to appeal."
+            },
+            {
+              "question": "Why is my Analytics data delayed?",
+              "answer": "Analytics for social media posts are typically synced every 4-6 hours. Depending on the platform's API limits (especially LinkedIn and X), real-time engagement data might have a slight delay before appearing in your dashboard."
+            },
+            {
+              "question": "My billing failed but my card was charged. What should I do?",
+              "answer": "Occasionally, payment gateways take a few hours to sync. If your plan hasn't updated within 2 hours, please submit a ticket below with your transaction ID or email us directly at info@bsrsdigital.in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dashboard",
+      "title": "Dashboard",
+      "seo": {
+        "title": "Dashboard | SpeIQ",
+        "description": "A demo SpeIQ dashboard with sample data: connect accounts, find a topic in your Feed and plan your first post on the content calendar."
+      },
+      "layout": [
+        {
+          "blockType": "dashboardHome",
+          "title": "Dashboard",
+          "subtitle": "Your accounts, ideas and posting plan in one place."
+        }
+      ]
+    },
+    {
+      "slug": "dashboard/composer",
+      "title": "Composer",
+      "seo": {
+        "title": "Composer | SpeIQ",
+        "description": "Draft a post once and see how it reads on X and LinkedIn in the SpeIQ demo composer, with character counters and sample drafts."
+      },
+      "layout": [
+        {
+          "blockType": "composerApp",
+          "title": "Composer",
+          "subtitle": "Draft a post once and see how it reads on each platform.",
+          "chip": "Demo \u00b7 sample data",
+          "suggestions": [
+            {
+              "text": "Three things we learned from our first month of posting on a steady schedule."
+            },
+            {
+              "text": "Behind the scenes: how one voice note became a week of posts."
+            },
+            {
+              "text": "A quick tip for small teams: write once, then adapt the post for each platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dashboard/analytics",
+      "title": "Analytics",
+      "seo": {
+        "title": "Analytics | SpeIQ",
+        "description": "Explore reach, engagement and follower growth by platform in the SpeIQ demo analytics page, using synthetic sample data."
+      },
+      "layout": [
+        {
+          "blockType": "analyticsApp",
+          "title": "Analytics",
+          "subtitle": "Reach, engagement and growth across your platforms, in sample data.",
+          "chip": "Sample data"
+        }
+      ]
+    },
+    {
+      "slug": "dashboard/feed",
+      "title": "Feed",
+      "seo": {
+        "title": "Feed | SpeIQ",
+        "description": "Posts from businesses and organisations on SpeIQ, shown in the order SpeIQ recommends. This demo shows six clearly labelled sample posts."
+      },
+      "layout": [
+        {
+          "blockType": "feedApp",
+          "title": "Feed",
+          "subtitle": "Posts from businesses and organisations on SpeIQ, in the order SpeIQ recommends for you.",
+          "note": "Sample posts. A connected SpeIQ account shows live posts here.",
+          "emptyTitle": "No posts yet",
+          "emptyBody": "When businesses and organisations you may like publish through SpeIQ, their posts will appear here.",
+          "errorTitle": "We couldn't load your feed",
+          "errorBody": "Check your connection and try again.",
+          "samplePosts": [
+            {
+              "organisationName": "Hollis Lane Bakery",
+              "hoursAgo": 2,
+              "text": "The first batch of sourdough is out of the oven. We're also baking cardamom buns today, but only until they run out.",
+              "imageUrl": "https://static.kite.ai/image/authenticated/s--pjjdBCVD--/v1797585845/app/8bcb7071-114f-4b85-ad06-5c2681099214/iter1/feed-bakery-loaves-0-bffd99.png",
+              "imageAlt": "Rows of freshly baked sourdough loaves cooling on a wooden bakery counter",
+              "imageWidth": 1600,
+              "imageHeight": 1200
+            },
+            {
+              "organisationName": "Northfield Design Studio",
+              "hoursAgo": 5,
+              "text": "We're opening two project slots for the spring. If you're planning a rebrand or a new website, send us a short note about what you're building."
+            },
+            {
+              "organisationName": "Riverside Running Club",
+              "hoursAgo": 9,
+              "text": "Saturday long run: meet at the boathouse at 7:30.\nAll paces welcome. We'll split into groups at the bridge.",
+              "imageUrl": "https://static.kite.ai/image/authenticated/s--MY60WRQa--/v1797585863/app/8bcb7071-114f-4b85-ad06-5c2681099214/iter1/feed-running-club-0-bffd99r.png",
+              "imageAlt": "A group of runners jogging together along a riverside path in the morning",
+              "imageWidth": 1600,
+              "imageHeight": 1200
+            },
+            {
+              "organisationName": "Tallyfold",
+              "hoursAgo": 26,
+              "text": "Version 2.4 is live. Shared templates now keep their formatting when teammates duplicate them, and the import screen is much faster."
+            },
+            {
+              "organisationName": "The Paper Lantern Bookshop",
+              "hoursAgo": 50,
+              "text": "New on the staff picks shelf this week: three debut novels, a book of essays on walking, and a children's atlas we can't stop reading aloud.",
+              "imageUrl": "https://static.kite.ai/image/authenticated/s--5vD4hGTd--/v1797585844/app/8bcb7071-114f-4b85-ad06-5c2681099214/iter1/feed-bookshop-shelves-2-bffd99.png",
+              "imageAlt": "Wooden bookshop shelves filled with books and a few titles displayed face out",
+              "imageWidth": 1600,
+              "imageHeight": 1200
+            },
+            {
+              "organisationName": "Greenway Family Clinic",
+              "hoursAgo": 100,
+              "text": "Seasonal flu vaccinations are now available by appointment. Walk-in hours stay the same, and our front desk can help you find a time that suits you."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

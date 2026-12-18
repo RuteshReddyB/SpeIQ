@@ -1,0 +1,189 @@
+@import 'tailwindcss';
+/* Tailwind v4 registers plugins from CSS. Kept for `prose` classes a site's
+ * own components use; the template's rich-text bodies do not depend on it
+ * (`richTextBodyClassName`). Without it, `prose` classes are no-ops. */
+@plugin "@tailwindcss/typography";
+
+/* This is the *public site's* stylesheet. The embedded CMS admin has its own
+ * Tailwind entry point (`src/admin/admin-ds.css`) with its own token set, so
+ * scanning `src/admin` here only harvests class names the site never renders. */
+@source not "../admin";
+
+@theme {
+  --color-page: #f5f7fa;
+  --color-ink: #0a0a0a;
+  --color-charcoal: #2a2b2f;
+  --color-muted: #6a6c73;
+  --color-mute: #8e9097;
+  --color-line: #e1e3e8;
+  --color-edge: #d0d2d7;
+  --color-soft: #eceef2;
+  --color-white: #ffffff;
+  --font-sans: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --radius-panel: 32px;
+  --radius-panel-sm: 28px;
+  --radius-inset: 22px;
+  --ease-out-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-page);
+  }
+  body {
+    background: var(--color-page);
+    color: var(--color-charcoal);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: #fff;
+  }
+  .on-dark h1,
+  .on-dark h2,
+  .on-dark h3,
+  .on-dark h4 {
+    color: #fff;
+  }
+}
+
+/* KiteImage wraps a CDN image in `<picture class="contents">`. A parent's
+ * child spacing lands on the picture, which draws no box, so the image
+ * inherits it. In `base`, so the image's own utilities win. */
+@layer base {
+  :where(picture.contents) > img {
+    margin: inherit;
+    border: inherit;
+  }
+}
+
+/* Dashboard shell: Header.tsx sets html[data-dash] to 'expanded' or 'compact'
+ * on /dashboard routes. The rail is fixed; main is pushed right. */
+html[data-dash] {
+  --rail-w: 232px;
+}
+html[data-dash='compact'] {
+  --rail-w: 80px;
+}
+@media (min-width: 821px) {
+  html[data-dash] main {
+    padding-left: var(--rail-w);
+    transition: padding-left 250ms var(--ease-out-quart);
+  }
+}
+
+/* signature pill-bar motif */
+@keyframes bar-breathe {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.pill-bar {
+  transform-origin: center;
+  animation: bar-breathe 2.4s ease-in-out infinite;
+}
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+.skeleton {
+  animation: skeleton-pulse 1.6s ease-in-out infinite;
+  background: var(--color-soft);
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+.shake {
+  animation: shake 280ms ease-in-out;
+}
+.sr-only-keep {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pill-bar,
+  .skeleton {
+    animation: none !important;
+  }
+}
+
+/* Hide Next.js dev/build indicators and error overlays. */
+nextjs-portal {
+  display: none !important;
+}
+
+/* Scroll reveal — pairs with src/components/scroll-reveal.tsx. Hidden state
+ * is gated on `html.js` so content stays visible without scripting. */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+html.js .reveal.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Site-wide reduced-motion guard — keep. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
